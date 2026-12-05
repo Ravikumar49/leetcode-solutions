@@ -1,39 +1,17 @@
 class Solution {
 public:
     string resultingString(string s) {
-        int n = s.size();
-        stack<char> st;
-        for(int i=0;i<n;i++) {
-            bool cond = true;
-            if(!st.empty() && cond) {
-                char top = st.top();
-                char curr = s[i];
-                if((abs(top - curr) == 1) || abs(top - curr) == 25) {
-                    cond = true;
-                    st.pop();
-                }
-                else {
-                    cond = false;
-                    st.push(curr);
+        string st;
+        for(char c : s) {
+            if(!st.empty()) {
+                int d = abs(st.back() - c);
+                if(d == 1 || d == 25) {
+                    st.pop_back();
+                    continue;
                 }
             }
-            else {
-                st.push(s[i]);
-            }
+            st.push_back(c);
         }
-        string ans = "";
-        while(!st.empty()) {
-            ans += st.top();
-            st.pop();
-        }
-        int i = 0, j = ans.size()-1;
-        while(i < j) {
-            char t = ans[i];
-            ans[i] = ans[j];
-            ans[j] = t;
-            i++;
-            j--;
-        }
-        return ans;
+        return st;
     }
 };
