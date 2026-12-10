@@ -13,6 +13,7 @@ public:
             int newVal = operations[i][1];
             int index = map[oldVal];
             nums[index] = newVal;
+            map.erase(oldVal);
             map[newVal] = index;
         }
         return nums;
