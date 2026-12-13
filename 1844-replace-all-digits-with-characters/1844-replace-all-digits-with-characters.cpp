@@ -14,9 +14,6 @@ public:
             char ch = s[i];
             int digit = s[i+1] - '0';
             char newCh = shift(ch, digit);
-            cout << ch << endl;
-            cout << digit << endl;
-            cout << newCh << endl;
             s[i+1] = newCh;
         }
         return s;
