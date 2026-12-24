@@ -319,6 +319,7 @@ Welcome to my repository dedicated to tracking my problem-solving journey on Lee
 | [0233-number-of-digit-one](https://github.com/Ravikumar49/leetcode-solutions/tree/main/0233-number-of-digit-one/) | Hard |
 | [0241-different-ways-to-add-parentheses](https://github.com/Ravikumar49/leetcode-solutions/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0268-missing-number](https://github.com/Ravikumar49/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/Ravikumar49/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [0342-power-of-four](https://github.com/Ravikumar49/leetcode-solutions/tree/main/0342-power-of-four/) | Easy |
 | [0371-sum-of-two-integers](https://github.com/Ravikumar49/leetcode-solutions/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/Ravikumar49/leetcode-solutions/tree/main/0375-guess-number-higher-or-lower-ii/) | Medium |
@@ -1457,6 +1458,7 @@ Welcome to my repository dedicated to tracking my problem-solving journey on Lee
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Ravikumar49/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [3227-vowels-game-in-a-string](https://github.com/Ravikumar49/leetcode-solutions/tree/main/3227-vowels-game-in-a-string/) | Medium |
 | [3828-final-element-after-subarray-deletions](https://github.com/Ravikumar49/leetcode-solutions/tree/main/3828-final-element-after-subarray-deletions/) | Medium |
 ## Dijkstra's Algorithm
